@@ -1,0 +1,4 @@
+interface:
+  display_name: "Burn Baby Burn"
+  short_description: "Plan useful agent work before usage limits reset"
+  default_prompt: "Use $burn-baby-burn to check my remaining agent usage and rank the best work I can finish before reset."
